@@ -1,0 +1,3 @@
+[submodule "news"]
+	path = news
+	url = https://github.com/HrithikD1/pers.ai-news.git
